@@ -5,7 +5,7 @@
 ---
 | Nama | NIM |
 |------|-----|
-|Fakhoor Izaz W.| G64170017|
+|Fakhoor Izaaz W.| G64170017|
 |Hafizh Haritsa| G64170045|
 |Rizky Abdullah F| G64170063|
 |Rafie Fadlurahman| G64170074|
