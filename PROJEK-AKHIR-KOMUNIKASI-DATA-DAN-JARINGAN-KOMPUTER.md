@@ -25,12 +25,21 @@
 ### A. Merancang VM Ubuntu Server
 1. Menginstall Ubuntu server di virtual box. Versi Ubuntu server yang akan digunakan adalah versi 64.Bit. Pilih New dan isi dengan nama Ubuntu Server. Lalu pilih Create.
 ![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/1.png)
-2. Sebelum melanjutkan langkah instalasi, lakukan pengaturan pada Network. Pilih Adapter 1, Klik Advanced. Pilih Port Forwading.
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/2.png)
 
-3. Tambahkan dua port, port pertama untuk http dan port kedua ssh. HTTP di isi dengan Hostport 8888 dan Guestport 80 sedangkan SSH di isi dengan Hostport 2200 dan Guestport 20.
+2. Sebelum melanjutkan langkah instalasi, lakukan pengaturan pada Network. Pilih Adapter 1, Klik Advanced. Pilih Port Forwading.
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/3.png)
+
+3. Tambahkan dua port, port pertama untuk http dan port kedua ssh. HTTP di isi dengan Hostport 8888 dan Guestport 80 sedangkan SSH di isi dengan Hostport 2200 dan Guestport 22.
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/4.png)
 
 4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/5.png)
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/6.png)
 
+5. Sebelum melakukan install beberapa packages pada ubuntu server, agar mempermudah penginstallan server agar.io, digunakan software bantuan yakni "puTTy". Melalui software puTTy,dilakukan konfigurasi dengan isian host name = "student@localhost" serta port = "2200"
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/7.png)
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/8.png)
 
 ### B. | Lakukan Update Packages Terbaru Dari Server |
 #### Langkah pertama adalah, sebelum menginstall berbagai packages yang dibutuhkan seperti socket, nodejs, dan npm. Sebaiknya lakukan peng-updatean berbagai sistem yang baru.
