@@ -26,13 +26,13 @@
 
 4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
 
-### * Update packages terbaru dari server.
+### - Update packages terbaru dari server.
 ---
-$ sudo apt update
+#### $ sudo apt update
 ---
-### * Install sistem ssh terbaru.
+### - Install sistem ssh terbaru.
 ---
-sudo apt install ssh 
+#### $ sudo apt install ssh 
 ---
 
 
