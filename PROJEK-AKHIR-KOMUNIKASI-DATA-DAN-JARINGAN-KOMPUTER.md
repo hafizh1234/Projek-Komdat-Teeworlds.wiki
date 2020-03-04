@@ -74,8 +74,8 @@
 
 ### B. | Lakukan Update Packages Terbaru Dari Server |
 #### Langkah pertama adalah, sebelum menginstall berbagai packages yang dibutuhkan seperti socket, nodejs, dan npm. Sebaiknya lakukan peng-updatean berbagai sistem yang baru.
-####''' $ sudo apt update
-#### $ sudo apt-get update'''
+#### $ sudo apt update
+#### $ sudo apt-get update
 ---
 
 ### C. | Lakukan Instalasi Sistem SSH Terbaru |
