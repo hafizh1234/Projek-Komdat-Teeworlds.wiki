@@ -86,17 +86,17 @@
 - The more food you eat, the slower you move
 
 ## Pembahasan
-### Kelebihan: 
+### A. Kelebihan: 
 - Halaman menu tampilan awal permainan sangat mudah dipahami oleh pengguna. 
 - Untuk memulai permainan, pengguna hanya mengisi nama pada kolom Nick dan memilih Play Game.
 - Aturan cara pemakaian aplikasi mudah dimengerti oleh pengguna dan tidak banyak tombol yang harus dihafalkan.
 
-### Kekurangan: 
+### B. Kekurangan: 
 - Tampilan mengenai aplikasi sangat sederhana. 
 - Tidak ada tantangan yang menarik dari permainan, sehingga hal ini memungkinkan mudah membuat pengguna merasa jenuh dan bosan.
 - Tidak ada setting server tambahan yang diperlukan untuk meningkatkan fungsi dan kinerja aplikasi.
 
-### Perbandingan dengan aplikasi sejenis.
+### C. Perbandingan dengan aplikasi sejenis.
 #### Cacing.Io merupakan salah satu aplikasi web games yang saat ini sedang popular. Jika dibandingkan dengan Aplikasi Agar.Io, aplikasi Cacing.Io memiliki tampilan (user interface yang menarik) dan memiliki fungsi dan kinerja aplikasi yang bagus. Oleh karena, sebaiknya dibutuhkan sebuah Maintenance untuk membuat backup database tiap pekan dan perlu peningkatan lebih dari aplikasi ini.
 
 ### Referensi: 
