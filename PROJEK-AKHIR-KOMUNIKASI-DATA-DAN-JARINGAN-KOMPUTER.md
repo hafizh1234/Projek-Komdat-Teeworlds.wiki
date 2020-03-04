@@ -8,7 +8,7 @@
 #### Rafie Fadlurahman (G64170074)
 
 ## Sekilas Tentang
-### Aplikasi Agar.IO Clone adalah salah satu aplikasi web server berbasis games yang dibangun dengan kanvas socket.IO dan HTML5 di atas NodeJS. Game ini merupakan game multiplayer yang menggambarkan sebuah karakter sel AGAR harus memakan karakter sel AGAR lain untuk berkembang menjadi lebih besar. Besarnya karakter merupakan massa yang telah dikumpulkan oleh pemain. 
+#### Aplikasi Agar.IO Clone adalah salah satu aplikasi web server berbasis games yang dibangun dengan kanvas socket.IO dan #### HTML5 di atas NodeJS. Game ini merupakan game multiplayer yang menggambarkan sebuah karakter sel AGAR harus memakan #### karakter sel AGAR lain untuk berkembang menjadi lebih besar. Besarnya karakter merupakan massa yang telah dikumpulkan #### oleh pemain. 
 
 #### Sumber Ilustrasi aplikasi web server Agar.IO Clone: https://www.youtube.com/watch?v=SBF5PP4YhRA
 
