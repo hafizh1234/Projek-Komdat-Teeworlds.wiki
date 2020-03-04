@@ -17,7 +17,7 @@
 5. Aplikasi Virtual Box dan Aplikasi Putty.
 
 ### Langkah-Langkah Instalasi: 
-### Merancang VM Ubuntu Server
+### * Merancang VM Ubuntu Server
 1. Menginstall Ubuntu server di virtual box. Versi Ubuntu server yang akan digunakan adalah versi 64.Bit. Pilih New dan isi dengan nama Ubuntu Server. Lalu pilih Create.
 
 2. Sebelum melanjutkan langkah instalasi, lakukan pengaturan pada Network. Pilih Adapter 1, Klik Advanced. Pilih Port Forwading.
@@ -26,7 +26,15 @@
 
 4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
 
-### 
+### * Update packages terbaru dari server.
+---
+$ sudo apt update
+---
+### * Install sistem ssh terbaru.
+---
+sudo apt install ssh 
+---
+
 
 
 
