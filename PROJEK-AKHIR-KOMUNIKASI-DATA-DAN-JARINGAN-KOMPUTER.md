@@ -111,6 +111,15 @@
 #### $ agar.io-clone
 #### $ npm start
 ---
+<break>
+<break>
+
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/9.png)
+
+<break>
+<break>
+
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/10.png)
 
 ## Cara Pemakaian
 ### Game Basics
@@ -146,3 +155,19 @@
 
 
 ### Catatan: Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman utama aplikasi Agar.Io Clone: 
+
+<break>
+<break>
+
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/11.png)
+
+<break>
+<break>
+
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/12.png)
+
+<break>
+<break>
+
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/13.png)
+
