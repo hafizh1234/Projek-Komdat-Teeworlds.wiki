@@ -48,7 +48,7 @@
 
 ![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/4.png)
 
-4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
+4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam student@csipb.
 
 <break>
 <break>
