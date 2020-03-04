@@ -71,7 +71,7 @@
 #### $ npm start
 ---
 
-### Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman berikut: 
+### | Catatan: Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman utama aplikasi Agar.Io Clone |: 
 
 ## Cara Pemakaian
 
