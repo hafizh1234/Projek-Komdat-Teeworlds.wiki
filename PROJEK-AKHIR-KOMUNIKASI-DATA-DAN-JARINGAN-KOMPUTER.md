@@ -71,4 +71,18 @@
 #### $ npm start
 ---
 
-### Buka port localhost:8888, maka akan dialihkan ke halaman berikut: 
+### Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman berikut: 
+
+## Cara Pemakaian
+
+## Game Basics
+- Move your mouse on the screen to move your character
+- Eat food and other players in order to grow your character (food respawns every time a player eats it)
+- A player's mass is the number of food particles eaten
+- Objective: Try to get fat and eat other players
+
+## Gameplay Rules
+- Players who haven't eaten yet cannot be eaten
+- Everytime a player joins the game, 3 food particles will spawn
+- Everytime a food particle is eaten by a player, 1 new food particle will respawn
+- The more food you eat, the slower you move
