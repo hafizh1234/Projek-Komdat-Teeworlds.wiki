@@ -21,7 +21,7 @@
 
 ### Langkah-Langkah Instalasi: 
 
-### * Merancang VM Ubuntu Server
+### A. Merancang VM Ubuntu Server
 1. Menginstall Ubuntu server di virtual box. Versi Ubuntu server yang akan digunakan adalah versi 64.Bit. Pilih New dan isi dengan nama Ubuntu Server. Lalu pilih Create.
 
 2. Sebelum melanjutkan langkah instalasi, lakukan pengaturan pada Network. Pilih Adapter 1, Klik Advanced. Pilih Port Forwading.
@@ -31,42 +31,42 @@
 4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
 
 
-### | Lakukan Update Packages Terbaru Dari Server |
+### B. | Lakukan Update Packages Terbaru Dari Server |
 #### Langkah pertama adalah, sebelum menginstall berbagai packages yang dibutuhkan seperti socket, nodejs, dan npm. Sebaiknya lakukan peng-updatean berbagai sistem yang baru.
 #### $ sudo apt update
 #### $ sudo apt-get update
 ---
 
-### | Lakukan Instalasi Sistem SSH Terbaru |
+### C. | Lakukan Instalasi Sistem SSH Terbaru |
 #### Langkah kedua adalah, install ssh server baru. Hal ini untuk mencegah agar tidak terjadinya error hostname.
 #### $ sudo apt install ssh 
 ---
 
-### | Lakukan Instalasi Socket dan express IO |
+### D. | Lakukan Instalasi Socket dan express IO |
 #### Langkah ketiga adalah, install socket-socket yang dibutuhkan oleh aplikasi Agar.IO Clone Hal ini nanti akan berguna untuk menyimpan hasil dari proses instalasi.
 #### $ npm install socket.io --save
 #### $ npm install express.io --save
 ---
 
-### | Lakukan Instalasi npm dan nodejs |
+### E. | Lakukan Instalasi npm dan nodejs |
 #### Langkah keempat adalah, install npm dan nodejs sebagai program pendukung dari pembuatan aplikasi Agar.IO Clone
 #### $ sudo apt-get install npm
 #### $ sudo apt-get install nodejs
 #### $ sudo add-apt-repository ppa:chris-lea/node.js 
 --- 
 
-### | Mendownload Aplikasi Web Server Agar.Io Melalui Link Github |
+### F. | Mendownload Aplikasi Web Server Agar.Io Melalui Link Github |
 #### $ sudo apt-get install git
 #### $ git clone https://github.com/huytd/agar.io-clone.git
 #### $ cd agar.io-clone
 --- 
 
-### | Lakukan Instalasi Aplikasi Agar.Io Clone, ketika akan melakukan instalasi maka akan berada pada direktori agar.io-clone|
+### G. | Lakukan Instalasi Aplikasi Agar.Io Clone, ketika akan melakukan instalasi maka akan berada pada direktori agar.io-clone|
 #### $ agar.io-clone
 #### $npm install
 ---
 
-### | Proses memulai menjalankan program dari Aplikasi Agar.IO Clone |
+### H. | Proses memulai menjalankan program dari Aplikasi Agar.IO Clone |
 #### $ agar.io-clone
 #### $ npm start
 ---
