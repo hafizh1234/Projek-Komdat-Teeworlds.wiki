@@ -30,27 +30,36 @@
 
 4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
 
-### - Update packages terbaru dari server.
+
+### * Lakukan Update Packages Terbaru Dari Server.
+#### Langkah pertama adalah, sebelum menginstall berbagai packages yang dibutuhkan seperti socket, nodejs, dan npm. Sebaiknya lakukan peng-updatean berbagai sistem yang baru.
 #### $ sudo apt update
 #### $ sudo apt-get update
 ---
 
-### - Install sistem ssh terbaru.
+### * Lakukan Instalasi Sistem SSH Terbaru.
+#### Langkah kedua adalah, install ssh server baru. Hal ini untuk mencegah agar tidak terjadinya error hostname.
 #### $ sudo apt install ssh 
 ---
 
-### - Install socket dan express IO.
+### * Lakukan Instalasi Socket dan express IO.
+#### Langkah ketiga adalah, install socket-socket yang dibutuhkan oleh aplikasi Agar.IO Clone Hal ini nanti akan berguna untuk menyimpan hasil dari proses instalasi.
 #### $ npm install socket.io --save
 #### $ npm install express.io --save
 ---
 
-### - Install npm dan nodejs
+### * Lakukan Instalasi npm dan nodejs
+#### Langkah keempat adalah, install npm dan nodejs sebagai program pendukung dari pembuatan aplikasi Agar.IO Clone
 #### $ sudo apt-get install npm
 #### $ sudo apt-get install nodejs
 #### $ sudo add-apt-repository ppa:chris-lea/node.js 
 --- 
 
+### * Mendownload Aplikasi Web Server Agar.Io Melalui Link Github.
+#### $ sudo apt-get install git
+#### $ git clone https://github.com/huytd/agar.io-clone.git
+#### $ cd agar.io-clone
+--- 
 
-
-
+### * Lakukan Instalasi Aplikasi Agar.Io Clone
 
