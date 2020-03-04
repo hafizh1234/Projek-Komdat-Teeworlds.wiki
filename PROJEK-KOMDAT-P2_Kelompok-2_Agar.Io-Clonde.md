@@ -147,14 +147,13 @@
 
 ### C. Perbandingan dengan aplikasi sejenis.
 #### Salah satu game yang memiliki konsep yang hampir serupa dengan game Agar.io adalah game Hole io. Hole io merupakan aplikasi web games yang cukup popular saat ini. Apabila disandingkan, game Hole io memiliki tampilan (user interface yang menarik) karena menggunakan model 3 Dimensi, namun diperlukan kinerja internet dan komputer yang lebih ketika memainkan game tersebut.
-
-### Referensi: 
+---
+## Referensi: 
 1. https://github.com/huytd/agar.io-clone
 2. https://sysads.co.uk/2015/07/21/how-to-install-your-agar-io-server-on-ubuntu-14-04/
 3. https://alternativeto.net/software/agar-io-clone/
-
-
-### Catatan: Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman utama aplikasi Agar.Io Clone: 
+---
+#### Catatan: Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman utama aplikasi Agar.Io Clone: 
 
 <break>
 <break>
