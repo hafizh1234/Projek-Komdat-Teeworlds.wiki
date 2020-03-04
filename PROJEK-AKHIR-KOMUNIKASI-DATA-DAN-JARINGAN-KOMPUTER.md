@@ -74,8 +74,8 @@
 
 ### B. | Lakukan Update Packages Terbaru Dari Server |
 #### Langkah pertama adalah, sebelum menginstall berbagai packages yang dibutuhkan seperti socket, nodejs, dan npm. Sebaiknya lakukan peng-updatean berbagai sistem yang baru.
-#### $ sudo apt update
-#### $ sudo apt-get update
+####''' $ sudo apt update
+#### $ sudo apt-get update'''
 ---
 
 ### C. | Lakukan Instalasi Sistem SSH Terbaru |
@@ -146,7 +146,7 @@
 - Tidak ada setting server tambahan yang diperlukan untuk meningkatkan fungsi dan kinerja aplikasi.
 
 ### C. Perbandingan dengan aplikasi sejenis.
-#### Cacing.Io merupakan salah satu aplikasi web games yang saat ini sedang popular. Jika dibandingkan dengan Aplikasi Agar.Io, aplikasi Cacing.Io memiliki tampilan (user interface yang menarik) dan memiliki fungsi dan kinerja aplikasi yang bagus. Oleh karena, sebaiknya dibutuhkan sebuah Maintenance untuk membuat backup database tiap pekan dan perlu peningkatan lebih dari aplikasi ini.
+#### Salah satu game yang memiliki konsep yang hampir serupa dengan game Agar.io adalah game Hole io. Hole io merupakan aplikasi web games yang cukup popular saat ini. Apabila disandingkan, game Hole io memiliki tampilan (user interface yang menarik) karena menggunakan model 3 Dimensi, namun diperlukan kinerja internet dan komputer yang lebih ketika memainkan game tersebut.
 
 ### Referensi: 
 1. https://github.com/huytd/agar.io-clone
