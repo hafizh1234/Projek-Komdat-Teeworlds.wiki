@@ -137,7 +137,7 @@
 ## Pembahasan
 ### A. Kelebihan: 
 - Halaman menu tampilan awal permainan sangat mudah dipahami oleh pengguna. 
-- Untuk memulai permainan, pengguna hanya mengisi nama pada kolom Nick dan memilih Play Game.
+- Untuk memulai permainan, pengguna hanya mengisi nama pada lembar Nick Name dan memilih Play Game.
 - Aturan cara pemakaian aplikasi mudah dimengerti oleh pengguna dan tidak banyak tombol yang harus dihafalkan.
 
 ### B. Kekurangan: 
