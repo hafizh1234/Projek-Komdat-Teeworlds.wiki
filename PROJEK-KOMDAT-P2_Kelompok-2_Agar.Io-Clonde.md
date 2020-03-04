@@ -41,7 +41,7 @@
 
 ![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/3.png)
 
-3. Tambahkan dua port, port pertama untuk http dan port kedua ssh. HTTP di isi dengan Hostport 8888 dan Guestport 80 sedangkan SSH di isi dengan Hostport 2200 dan Guestport 22.
+3. Tambahkan dua port, port pertama untuk http dan port kedua ssh. HTTP di isi dengan Host port 8888 dan Guest port 3000 sedangkan SSH di isi dengan Hostport 2200 dan Guestport 22.
 
 <break>
 <break>
