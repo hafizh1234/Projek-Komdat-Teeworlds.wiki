@@ -55,7 +55,7 @@
 #### $ sudo add-apt-repository ppa:chris-lea/node.js 
 --- 
 
-### * Mendownload Aplikasi Web Server Agar.Io Melalui Link Github.
+### |Mendownload Aplikasi Web Server Agar.Io Melalui Link Github|
 #### $ sudo apt-get install git
 #### $ git clone https://github.com/huytd/agar.io-clone.git
 #### $ cd agar.io-clone
