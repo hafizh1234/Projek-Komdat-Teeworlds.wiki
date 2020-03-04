@@ -24,7 +24,7 @@
 
 ### A. Merancang VM Ubuntu Server
 1. Menginstall Ubuntu server di virtual box. Versi Ubuntu server yang akan digunakan adalah versi 64.Bit. Pilih New dan isi dengan nama Ubuntu Server. Lalu pilih Create.
-
+![Ubuntu Server](https://github.com/hafizh1234/Projek-Komdat-Teeworlds/blob/master/Images/1.png)
 2. Sebelum melanjutkan langkah instalasi, lakukan pengaturan pada Network. Pilih Adapter 1, Klik Advanced. Pilih Port Forwading.
 
 3. Tambahkan dua port, port pertama untuk http dan port kedua ssh. HTTP di isi dengan Hostport 8888 dan Guestport 80 sedangkan SSH di isi dengan Hostport 2200 dan Guestport 20.
