@@ -26,18 +26,18 @@
 
 4. Klik Start. Tunggu hingga proses instalasi sampai selesai masuk ke dalam sshcsipb@localhost.
 
-#### - Update packages terbaru dari server.
+### - Update packages terbaru dari server.
 #### $ sudo apt update
 #### $ sudo apt-get update
 ---
-#### - Install sistem ssh terbaru.
+### - Install sistem ssh terbaru.
 #### $ sudo apt install ssh 
 ---
-#### Install socket dan express IO.
+### - Install socket dan express IO.
 #### $ npm install socket.io --save
 #### $ npm install express.io --save
 ---
-#### - Install npm dan nodejs
+### - Install npm dan nodejs
 #### $ sudo apt-get install npm
 #### $ sudo apt-get install nodejs
 #### $ sudo add-apt-repository ppa:chris-lea/node.js 
