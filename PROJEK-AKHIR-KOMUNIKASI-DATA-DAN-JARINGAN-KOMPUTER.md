@@ -8,7 +8,8 @@
 #### Rafie Fadlurahman (G64170074)
 
 ## Sekilas Tentang
-#### Aplikasi Agar.IO Clone adalah salah satu aplikasi web server berbasis games yang dibangun dengan kanvas socket.IO dan HTML5 di atas NodeJS. Game ini merupakan game multiplayer yang menggambarkan sebuah karakter harus memakan karakter sel agar lain untuk berkembang menjadi lebih besar.
+#### Aplikasi Agar.IO Clone adalah salah satu aplikasi web server berbasis games yang dibangun dengan kanvas socket.IO dan HTML5 di atas NodeJS. Game ini merupakan game multiplayer yang menggambarkan sebuah karakter sel AGAR harus memakan karakter sel AGAR lain untuk berkembang menjadi lebih besar. Besarnya karakter merupakan massa yang telah dikumpulkan oleh pemain. 
+
 #### Sumber Ilustrasi aplikasi web server Agar.IO Clone: https://www.youtube.com/watch?v=SBF5PP4YhRA
 
 ## Instalasi
@@ -71,18 +72,37 @@
 #### $ npm start
 ---
 
-### H. Catatan: Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman utama aplikasi Agar.Io Clone: 
-
 ## Cara Pemakaian
-
-## Game Basics
+### Game Basics
 - Move your mouse on the screen to move your character
 - Eat food and other players in order to grow your character (food respawns every time a player eats it)
 - A player's mass is the number of food particles eaten
 - Objective: Try to get fat and eat other players
 
-## Gameplay Rules
+### Gameplay Rules
 - Players who haven't eaten yet cannot be eaten
 - Everytime a player joins the game, 3 food particles will spawn
 - Everytime a food particle is eaten by a player, 1 new food particle will respawn
 - The more food you eat, the slower you move
+
+## Pembahasan
+### Kelebihan: 
+- Halaman menu tampilan awal permainan sangat mudah dipahami oleh pengguna. 
+- Untuk memulai permainan, pengguna hanya mengisi nama pada kolom Nick dan memilih Play Game.
+- Aturan cara pemakaian aplikasi mudah dimengerti oleh pengguna dan tidak banyak tombol yang harus dihafalkan.
+
+### Kekurangan: 
+- Tampilan mengenai aplikasi sangat sederhana. 
+- Tidak ada tantangan yang menarik dari permainan, sehingga hal ini memungkinkan mudah membuat pengguna merasa jenuh dan bosan.
+- Tidak ada setting server tambahan yang diperlukan untuk meningkatkan fungsi dan kinerja aplikasi.
+
+### Perbandingan dengan aplikasi sejenis.
+#### Cacing.Io merupakan salah satu aplikasi web games yang saat ini sedang popular. Jika dibandingkan dengan Aplikasi Agar.Io, aplikasi Cacing.Io memiliki tampilan (user interface yang menarik) dan memiliki fungsi dan kinerja aplikasi yang bagus. Oleh karena, sebaiknya dibutuhkan sebuah Maintenance untuk membuat backup database tiap pekan dan perlu peningkatan lebih dari aplikasi ini.
+
+### Referensi: 
+1. https://github.com/huytd/agar.io-clone
+2. https://sysads.co.uk/2015/07/21/how-to-install-your-agar-io-server-on-ubuntu-14-04/
+3. https://alternativeto.net/software/agar-io-clone/
+
+
+### Catatan: Untuk melakukan demonstrasi aplikasi web Agar.Io Clone setelah selesai proses instalasi, ketik di halaman web port localhost:8888, maka akan dialihkan ke halaman utama aplikasi Agar.Io Clone: 
